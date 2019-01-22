@@ -41,12 +41,10 @@
     clear-day, clear-night, rain, snow, sleet, wind, fog, cloudy, partly-cloudy-day, or partly-cloudy-night
 
 - 샘플: https://api.darksky.net/forecast/cc803bd0a19148aac2e048eef92fb0cc/37.497072,127.02857770000003,1548118800
-
-![ㄲ](https://www.notion.so/A2-API-d14820cb6a564616ac782ae35c9cdd43#afad65e78f1d4e7d83bd77abfeadc775)
 - 참고
     - 오픈소스
         - [https://github.com/sxg/ForecastIO](https://github.com/sxg/ForecastIO)
         - [https://github.com/loopwxservices/WXKDarkSky](https://github.com/loopwxservices/WXKDarkSky)
 
 - Swift. OpenWeather API 사용하기
-[https://devmjun.github.io/archive/OpenWeather](https://devmjun.github.io/archive/OpenWeather)![](https://www.notion.so/A2-API-d14820cb6a564616ac782ae35c9cdd43#afad65e78f1d4e7d83bd77abfeadc775)
+[https://devmjun.github.io/archive/OpenWeather](https://devmjun.github.io/archive/OpenWeather)
