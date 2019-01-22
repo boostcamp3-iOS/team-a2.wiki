@@ -1,4 +1,4 @@
-# tree Commit Guide
+# One Day Commit Guide
 
 ## Introduction
 
