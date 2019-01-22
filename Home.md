@@ -16,3 +16,4 @@ Welcome to the team-a2 wiki!
 
 # 중간 산출물
 [DayOne 기능정리](https://github.com/boostcamp3-iOS/team-a2/wiki/dayone-function-list)
+[날씨 API 정리](https://github.com/boostcamp3-iOS/team-a2/wiki/날씨-API-정리)
