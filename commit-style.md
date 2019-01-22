@@ -11,10 +11,11 @@ branch 이름은 **스네이크 표기법**을 사용합니다.
 feature/memo_list 
 feature/add_memo
 
-각 기능 개발이 끝나면 develop branch 으로 merge 합니다.
+### 각 기능 개발이 끝나면 develop branch 으로 merge 합니다.
+
 feature -> develop merge시 커밋은 하나로 작성합니다.
-feature 단의 commit 은 개발자의 취향에 따릅니다.
-단, 반드시 build가 되는지 확인하고 commit 해야 합니다.
+
+feature 단의 commit 은 개발자의 취향에 따릅니다. 단, **반드시 build가 되는지 확인하고** commit 해야 합니다.
 
 develop, master commit 메시지는 다음과 같이 작성합니다.
 
@@ -29,6 +30,7 @@ develop, master commit 메시지는 다음과 같이 작성합니다.
 
 ## Title
 타이틀은 한 문장으로 작성합니다.
+
 연관된 기능을 하나의 커밋으로 작성합니다. 두 개의 기능을 동시에 변경했다면 두 개의 커밋이 만들어져야 합니다.
 
 - `[생성]` : 새로운 기능을 생성할때 사용
