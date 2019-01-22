@@ -10,10 +10,6 @@ Welcome to the team-a2 wiki!
 
 [coding style guide](https://github.com/boostcamp3-iOS/team-a2/wiki/coding-style)
 
-[raywenderlich](https://github.com/raywenderlich/swift-style-guide)
-
-[swift-api-guideline](https://gist.github.com/godrm/d07ae33973bf71c5324058406dfe42dd)
-
 [commit style guide](https://github.com/boostcamp3-iOS/team-a2/wiki/commit-style)
 # Tutoring Log
 [1주차](https://github.com/boostcamp3-iOS/team-a2/wiki/Week1)
