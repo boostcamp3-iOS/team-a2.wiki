@@ -8,6 +8,8 @@ Welcome to the team-a2 wiki!
 # Coding Style
 **기본적으로 swift style guide를 따릅니다.**
 
+[coding style guide](https://github.com/boostcamp3-iOS/team-a2/wiki/coding-style)
+
 [raywenderlich](https://github.com/raywenderlich/swift-style-guide)
 
 [swift-api-guideline](https://gist.github.com/godrm/d07ae33973bf71c5324058406dfe42dd)
