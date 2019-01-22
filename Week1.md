@@ -2,8 +2,6 @@
 
 **1. 키보드에 액세서리 뷰 언제, 어떤 것을 사용하는가?**
 
-상황에 따라 다른 것 같다.
-
 **2. 노치가 있는 아이폰을 사용하고 있는데 네트워크 인디케이터가 표시되지 않는다. 네트워크 상황에서는 인디케이터가 무조건 표시되어야 한다고 알고있는데 네트워크 인디케이터가 보이지 않는다면 왜 그런것인가?**
 
  On devices without edge-to-edge displays, a network activity indicator spins in the status bar at the top of the screen as networking occurs. It disappears when networking is complete. This indicator looks just like an activity indicator and is noninteractive.(edge-to-edge display 노치 디자인 외에는 네트워크 인디케이터가 표시된다.)
