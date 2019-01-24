@@ -9,4 +9,24 @@
 9. 기능 단위로 스토리보드를 나눠서 사용
 
 
+Example
+``` swift
+class ViewController: UIViewController {
+   //MARK: - Properties
+   //MARK: IBOutlets
+
+   //MARK: Private Properties
+
+   //MARK: - Methods
+   //MARK: Override Methods
+   //MARK: Private Methods
+
+   //MARK: IBActions
+}
+
+//MARK: - Extensions
+//MARK: UIScrollViewDelegate
+//MARK: UITableViewDelegate
+```
+
 
