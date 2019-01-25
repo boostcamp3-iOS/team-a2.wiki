@@ -54,9 +54,15 @@
 **4. field**
 
 
-| Tables   |      Are      |  Cool |
-|----------|:-------------:|------:|
-| col 1 is |  left-aligned | $1600 |
-| col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
+| Field Type   |      Class      |  Description |
+|--------------|:---------------:|:---------------------|
+| Asset        |  CKAsset        | 레코드와 연관되지만 별도로 저장되는 큰 용량의 파일 |
+| Bytes        |  NSData         |  레코드와 함께 저장되는 바이트 버퍼용 레퍼 |
+| Date/Time    |  NSData         |  날짜/시간 |
+| Double       |  NSNumber       |  Double |
+| Int(64)      |  NSNumber       |  Integer |
+| Location     |  CLLocation     |  지리적 좌표와 고도 |
+| Reference    |  CKReference    |  한 객체와 다른 객체와의 관계 |
+| String       |  NSString       |  변경할 수 없는 텍스트 문자열(immutable) |
+| List         |  NSArray        |  위의 필드 유형 중 하나의 배열   |
 
