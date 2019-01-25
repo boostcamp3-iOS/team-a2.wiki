@@ -30,7 +30,7 @@
 
 ## CloudKit 구성요소
 
-**1. container**
+1. container
     - iCloud container 또는 ubiquity container라고 불리며 [CKContainer](https://developer.apple.com/documentation/cloudkit/ckdatabase)로 표현된다.
     - 여러개의 앱과 사용자가 iCloud에 접근 할 수 있지만 데이터는 containers라는 파티션에 분리, 캡슐화되어 저장
     - 앱에 속한 container가 다른 개발자의 앱으로 액세스는 불가, 앱은 컨테이너 공유 가능, 여러 앱이 컨테이너를 공유 할 수 있고 하나의 앱이 여러 컨테이너를 사용할 수 있다.
@@ -38,21 +38,20 @@
     - Default 컨테이너의 identifier는 앱의 번들 ID와 일치 지정한 모든 containers의 Id는 모든 개발자 계정에서 고유해야 한다.
     - 런타임동안 CKContainer 객체를 사용해서 특정 컨테이너에 대한 작업을 수행할 수 있다.
 
-**2. database**
+2. database
     - 각 컨테이너는 공개(public) 데이터베이스와 비공개(private) 데이터베이스로 나누어지고 각각은 [CKDatabase](https://developer.apple.com/documentation/cloudkit/ckdatabase) 객체에 의해서 표현된다.
     - 모든 사용자는 공개 데이터베이스를 읽기 가능하고, 쓰기는 iCloud credential이 필요하다.
     - 앱의 각 사용자마다 비공개 데이터베이스가 있지만 앱은 현재사용자의 비공개 데이터베이스만 엑세스 가능하다. 읽기 쓰기 둘다 iCloud credential 필요하다.
     - 만일 앱이 공개 데이터베이스에서 데이터를 읽는 것 이상의 작업을 수행한다면 레코드를 저장하기전에 사용자가 로그인한 상태인지 확인할 것. 에러를 방지하려면 사용자가 로그인할 때까지 레코드를 저장하는 UI는 비활성화 해 둘 것.
 
-**3. record**
+3. record
     - [CKRecord](https://developer.apple.com/documentation/cloudkit/ckrecord) 클래스 인스턴스에 의해서 표현
     - 당신은 operation 객체 또는 CKContainer 와 CKDatabase 클래스의 편의 메써드를 사용해서 레코드를 가져오고(Fetch) 저장한다.
     - Operation 객체는 한번에 여러 레코드에서 작동될 수 있고, 레코드가 적절한 순서로 저장될 수 있도록 종속성을 사용하여 구성될 수 있다. Operation Operation 객체는 NSOperation 클래스를 기반으로 하며 당신앱의 다른 작업흐름과 통합될 수 있다.
     - 원하는 레코드의 ID를 알고 있다면 fetch를 사용, 모른다면 [CKQuery](https://developer.apple.com/documentation/cloudkit/ckquery)와 predicate을 사용하여 레코드를 쿼리할 수 있는 기능을 제공한다.
     - subscriptions(구독)을 사용해서 데이터베이스의 특정 부분이 변경될 때 서버가 알릴 수 있도록 할 것([Subscribing to Record Changes](https://developer.apple.com/library/archive/documentation/DataManagement/Conceptual/CloudKitQuickStart/SubscribingtoRecordChanges/SubscribingtoRecordChanges.html#//apple_ref/doc/uid/TP40014987-CH8))
 
-**4. field**
-
+4. field
 
 | Field Type   |      Class      |  Description |
 |--------------|:---------------:|:---------------------|
