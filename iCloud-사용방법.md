@@ -65,3 +65,47 @@
 | String       |  NSString       |  변경할 수 없는 텍스트 문자열(immutable) |
 | List         |  NSArray        |  위의 필드 유형 중 하나의 배열   |
 
+## 사용예시
+``` swift
+import CKCloud
+```
+1. 컨테이너 및 데이터베이스 가져오기
+```swift
+let myContainer = CKContainer.default() // .entitlements file에 있는 default 컨테이너 선택
+let publicDatabase = myContainer.publicCloudDatabase
+// let privateDatabase = myContainer.privateCloudDatabase
+```
+2. 레코드 생성 및 필드 추가
+```swift
+let entryRecordID = CKRecordID(recordName: "115") // dashboard에서 선 레코드ID
+let entryRecord = CKRecord(recordType: "Entry", recordID: EntryRecordID)
+
+entryRecord["title"] = "Hello world" as NSString
+entryRecord["date"] = NSDate.init() as NSDate
+entryRecord["content"] = "Hi, nice to meet you." as NSString
+```
+3. 레코드 저장하기
+``` swift
+publicDatabase.save(entryRecord) {
+    (record, error) in
+    if let error = error {
+        // Insert error handling
+        return
+    }
+    // Insert successfully saved record code
+}
+```
+4. 모든 레코드 찾기
+```swift
+let predicate = NSPredicate(value: true) // 모든 레코드를 찾는 predicate
+let query = CKQuery(recordType: "Entry", predicate: predicate)
+
+privateDB.perform(query, inZoneWith: nil) { 
+    (results, error) in
+    if let error = error {
+        // Insert error handling
+        return
+    }
+    // Insert successfully read all "Entry" type records
+}
+```
