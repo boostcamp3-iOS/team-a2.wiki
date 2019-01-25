@@ -100,12 +100,35 @@ publicDatabase.save(entryRecord) {
 let predicate = NSPredicate(value: true) // 모든 레코드를 찾는 predicate
 let query = CKQuery(recordType: "Entry", predicate: predicate)
 
+privateDatabase.perform(query, inZoneWith: nil) { 
+    (results, error) in
+    if let error = error {
+        // Insert error handling
+        return
+    }
+    // Insert successfully read all "Entry" type records code
+}
+```
+
+5. 모든 레코드 삭제하기
+```swift
+let predicate = NSPredicate(value: true)
+let query = CKQuery(recordType: "Entry", predicate: predicate)
 privateDB.perform(query, inZoneWith: nil) { 
     (results, error) in
     if let error = error {
         // Insert error handling
         return
     }
-    // Insert successfully read all "Entry" type records
+    if results != nil {
+        for entry in results! {
+            self.privateDB.delete(withRecordID: entry.recordID) { _, error in
+            if let error = error {
+                // Insert error handling
+                return
+            }
+            // Insert successfully deleted record code
+        }
+    }
 }
 ```
