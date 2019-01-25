@@ -7,7 +7,7 @@
 2. iCloud document storage: 워드프로세싱 문서, 그림 같은 사용자가 볼 수 있는 파일기반의 정보와 그리고 복합적인 앱상태를 저장하기 위함.
 3. CloudKit storage: iCloud에 당신 자신의 구조화된 데이터를 관리하고 당신의 사용자간에 데이터를 공유하기 위함.
 4. ~~Core Data storage: shoebox 스타일 앱과 서버기반, 구조화된 콘텐트를 위한 멀티디바이스 데이터베이스 솔루션을 위한 코어 데이터 스토리지. 
- iCloud Core Data 스토리지는 iCloud document 스토리지에 기반해 설계되고 같은 iCloud APIs를 채용한다.~~ (The use of iCloud with Core Data has been deprecated)
+ iCloud Core Data 스토리지는 iCloud document 스토리지에 기반해 설계되고 같은 iCloud APIs를 채용한다.~~ **(The use of iCloud with Core Data has been deprecated)**
 
 ## iCloud에 저장해도 되는 것들과 저장하지 말아야 할 것들
 * iCloud에 저장해도 되는 것들:
@@ -30,14 +30,14 @@
 
 ## CloudKit 구성요소
 1. container
-    - iCloud container 또는 ubiquity container라고 불린다.
+    - iCloud container 또는 ubiquity container라고 불리며 [CKContainer](https://developer.apple.com/documentation/cloudkit/ckdatabase)로 표현된다.
     - 여러개의 앱과 사용자가 iCloud에 접근 할 수 있지만 데이터는 containers라는 파티션에 분리, 캡슐화되어 저장
     - 앱에 속한 container가 다른 개발자의 앱으로 액세스는 불가, 앱은 컨테이너 공유 가능, 여러 앱이 컨테이너를 공유 할 수 있고 하나의 앱이 여러 컨테이너를 사용할 수 있다.
     - 기본적으로 app하나에 default 컨테이너 하나 존재, custom 컨테이너 추가 가능
     - Default 컨테이너의 identifier는 앱의 번들 ID와 일치 지정한 모든 containers의 Id는 모든 개발자 계정에서 고유해야 한다.
     - 런타임동안 CKContainer 객체를 사용해서 특정 컨테이너에 대한 작업을 수행할 수 있다.
 2. database
-    - 각 컨테이너는 공개(public) 데이터베이스와 비공개(private) 데이터베이스로 나누어지고 각각은 CKDatabase 객체에 의해서 표현된다.
+    - 각 컨테이너는 공개(public) 데이터베이스와 비공개(private) 데이터베이스로 나누어지고 각각은 [CKDatabase](https://developer.apple.com/documentation/cloudkit/ckdatabase) 객체에 의해서 표현된다.
     - 모든 사용자는 공개 데이터베이스를 읽기 가능하고, 쓰기는 iCloud credential이 필요하다.
     - 앱의 각 사용자마다 비공개 데이터베이스가 있지만 앱은 현재사용자의 비공개 데이터베이스만 엑세스 가능하다. 읽기 쓰기 둘다 iCloud credential 필요하다.
     - 만일 앱이 공개 데이터베이스에서 데이터를 읽는 것 이상의 작업을 수행한다면 레코드를 저장하기전에 사용자가 로그인한 상태인지 확인할 것. 에러를 방지하려면 사용자가 로그인할 때까지 레코드를 저장하는 UI는 비활성화 해 둘 것.
