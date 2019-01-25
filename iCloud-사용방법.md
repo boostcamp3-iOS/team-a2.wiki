@@ -95,7 +95,7 @@ publicDatabase.save(entryRecord) {
     // Insert successfully saved record code
 }
 ```
-4. 모든 레코드 찾기
+4. 모든 레코드(Entry) 찾기
 ```swift
 let predicate = NSPredicate(value: true) // 모든 레코드를 찾는 predicate
 let query = CKQuery(recordType: "Entry", predicate: predicate)
@@ -106,11 +106,11 @@ privateDatabase.perform(query, inZoneWith: nil) {
         // Insert error handling
         return
     }
-    // Insert successfully read all "Entry" type records code
+    // Insert successfully read all records code
 }
 ```
 
-5. 모든 레코드 삭제하기
+5. 모든 레코드(Entry) 삭제하기
 ```swift
 let predicate = NSPredicate(value: true)
 let query = CKQuery(recordType: "Entry", predicate: predicate)
