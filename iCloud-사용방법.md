@@ -120,8 +120,9 @@ privateDB.perform(query, inZoneWith: nil) {
         // Insert error handling
         return
     }
-    if results != nil {
-        for entry in results! {
+
+    if let entries = results {
+        for entry in entries {
             self.privateDB.delete(withRecordID: entry.recordID) { _, error in
             if let error = error {
                 // Insert error handling
