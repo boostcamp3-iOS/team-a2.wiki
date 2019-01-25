@@ -13,7 +13,7 @@ Welcome to the team-a2 wiki!
 [commit style guide](https://github.com/boostcamp3-iOS/team-a2/wiki/commit-style)
 # Tutoring Log
 - [1주차 - 월요일](https://github.com/boostcamp3-iOS/team-a2/wiki/Week1)
-- [1주차 - 목요일](https://github.com/boostcamp3-iOS/team-a2/wiki/Week1-2)
+- [1주차 - 목요일](https://github.com/boostcamp3-iOS/team-a2/wiki/1%EC%A3%BC%EC%B0%A8-%EB%AA%A9%EC%9A%94%EC%9D%BC)
 
 
 # 중간 산출물
