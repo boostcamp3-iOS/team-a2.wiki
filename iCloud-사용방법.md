@@ -25,7 +25,7 @@
 1. CloudKit을 사용하기 전에 Xcode 프로젝트에서 앱의 타겟이 iCloud와 Cloudkit을 사용하도록 활성화 해야한다.(Apple developer program에 가입되어 있어야 iCloud를 사용 할 수 있다.)
 2. Xcode를 사용해서 클라우드킷을 설정하면 Xcode는 entitlements(자격) 파일을 앱에 추가하고 앱의 번들ID를 기반으로한 디폴트 컨테이너를 사용하도록 설정한다.
 3. 추가적인 컨테이너를 생성할 수 있고 그 컨테이너를 다른앱과 공유할 수도 있다.
-4. Xcode가 해당 컨테이너를 생성하자마자 CloudKit Dashboard 웹 툴(웹페이지)로 그것에 접근할 수 잇게된다.
+4. Xcode가 해당 컨테이너를 생성하자마자 CloudKit Dashboard 웹 툴(웹페이지)로 컨테이너에 접근할 수 있게된다.
 > [Enabling CloudKit in Your App](https://developer.apple.com/library/archive/documentation/DataManagement/Conceptual/CloudKitQuickStart/EnablingiCloudandConfiguringCloudKit/EnablingiCloudandConfiguringCloudKit.html#//apple_ref/doc/uid/TP40014987-CH2)
 
 ## CloudKit 구성요소
