@@ -14,7 +14,7 @@ Welcome to the team-a2 wiki!
 # Tutoring Log
 - [1주차 - 월요일](https://github.com/boostcamp3-iOS/team-a2/wiki/1%EC%A3%BC%EC%B0%A8-%EC%9B%94%EC%9A%94%EC%9D%BC)
 - [1주차 - 목요일](https://github.com/boostcamp3-iOS/team-a2/wiki/1%EC%A3%BC%EC%B0%A8-%EB%AA%A9%EC%9A%94%EC%9D%BC)
-- [개발 인증서 만들기 및 공유하기](https://github.com/boostcamp3-iOS/team-a2/wiki/1)
+- [개발 인증서 만들기 및 공유하기](https://github.com/boostcamp3-iOS/team-a2/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%B8%EC%A6%9D%EC%84%9C-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EB%B0%8F-%EA%B3%B5%EC%9C%A0%ED%95%98%EA%B8%B0)
 
 # 중간 산출물
 - [DayOne 기능정리](https://github.com/boostcamp3-iOS/team-a2/wiki/DayOne-%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC) 
