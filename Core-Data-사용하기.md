@@ -17,3 +17,7 @@
 기본적으로 TableView와 함께 사용할 거라면 NSFetchedViewControllerDelegate 를 사용하는 것이 간편합니다.
 그 외의 경우가 있을지 몰라서 Service class를 남겨두었습니다.
 사용방식은 Service Text File을 참고해주세요.
+
+## 참고링크
+[CoreData vs DBMS](https://www.letmecompile.com/%EC%BD%94%EC%96%B4%EB%8D%B0%EC%9D%B4%ED%84%B0core-data%EC%99%80-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9D%98-%EC%B0%A8%EC%9D%B4/)
+[Apple CoreData Programing Guide](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/CoreData/index.html#//apple_ref/doc/uid/TP40001075-CH2-SW1)
