@@ -28,3 +28,4 @@ Welcome to the team-a2 wiki!
 # Sharing
 - [개발 인증서 만들기 및 공유하기](https://github.com/boostcamp3-iOS/team-a2/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%B8%EC%A6%9D%EC%84%9C-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EB%B0%8F-%EA%B3%B5%EC%9C%A0%ED%95%98%EA%B8%B0)
 - [iCloud 사용방법(작성중)](https://github.com/boostcamp3-iOS/team-a2/wiki/iCloud-%EC%82%AC%EC%9A%A9%EB%B0%A9%EB%B2%95)
+- [Core Data 사용](https://github.com/boostcamp3-iOS/team-a2/wiki/Core-Data-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
