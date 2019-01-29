@@ -11,8 +11,8 @@
 * **CoreDataStack** : 영속성 유지와 관련된 데이터를 다룹니다. 데이터 저장에 사용되는 context나 저장할 URL등을 다룹니다.
 * **EntityService** : 각 엔티티 별 필요한 API 를 정의한 클래스입니다.
 * **SampleCoreDataViewController** : Journal Entity를 추가하고 삭제하고 보여주는 ViewController입니다.
- - NSFetchedViewController 를 사용하여 데이터가 업데이트 될 때마다 tableView에 동작을 수행하도록 합니다.
- - 계속 추가하다 보면 두번째 줄에 계속 더해지는 오류가 있습니다. ㅜㅜ
+    * NSFetchedViewController 를 사용하여 데이터가 업데이트 될 때마다 tableView에 동작을 수행하도록 합니다.
+    * 계속 추가하다 보면 두번째 줄에 계속 더해지는 오류가 있습니다. ㅜㅜ
 
 기본적으로 TableView와 함께 사용할 거라면 NSFetchedViewControllerDelegate 를 사용하는 것이 간편합니다.
 그 외의 경우가 있을지 몰라서 Service class를 남겨두었습니다.
