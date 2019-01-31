@@ -1,5 +1,3 @@
-# Core Data
-
 ## Core Data 소개
 Core Data는 model layer 객체들을 관리하기 위한 **Apple 프레임워크** 입니다.
   - [Core Data Programming Guide](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/CoreData/index.html#//apple_ref/doc/uid/TP40001075-CH2-SW1)
