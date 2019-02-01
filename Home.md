@@ -15,6 +15,7 @@ Welcome to the team-a2 wiki!
 - [1주차 - 월요일](https://github.com/boostcamp3-iOS/team-a2/wiki/1%EC%A3%BC%EC%B0%A8-%EC%9B%94%EC%9A%94%EC%9D%BC)
 - [1주차 - 목요일](https://github.com/boostcamp3-iOS/team-a2/wiki/1%EC%A3%BC%EC%B0%A8-%EB%AA%A9%EC%9A%94%EC%9D%BC)
 - [2주차 - 월요일](https://github.com/boostcamp3-iOS/team-a2/wiki/2주차---월요일)
+- [2주차 - 목요일](https://github.com/boostcamp3-iOS/team-a2/wiki/2주차-목요일)
 - [과제1 - 데이터 CRUD에 해당하는 HTTP 메서드를 연결지어보고 각 특징에 대해 면밀히 분석 후 모둠이 구상하는 서비스에서 어떤 API에 어떻게 적용되어야 하는지 논의해보기](https://www.notion.so/Assignment1-HTTP-API-512f5fef91cd4d999159125ca89aada1)
 - [과제2 - 인코딩에 대해 알아보고 그것을 통해 우리는 무엇을 더 배워볼 수 있을까 고민해보고 더 깊이 탐구한 내용에 대해 정리해보기
 ](https://github.com/boostcamp3-iOS/team-a2/wiki/Encoding)
