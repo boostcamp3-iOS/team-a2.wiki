@@ -19,6 +19,8 @@ Welcome to the team-a2 wiki!
 - [과제1 - 데이터 CRUD에 해당하는 HTTP 메서드를 연결지어보고 각 특징에 대해 면밀히 분석 후 모둠이 구상하는 서비스에서 어떤 API에 어떻게 적용되어야 하는지 논의해보기](https://www.notion.so/Assignment1-HTTP-API-512f5fef91cd4d999159125ca89aada1)
 - [과제2 - 인코딩에 대해 알아보고 그것을 통해 우리는 무엇을 더 배워볼 수 있을까 고민해보고 더 깊이 탐구한 내용에 대해 정리해보기
 ](https://github.com/boostcamp3-iOS/team-a2/wiki/Encoding)
+- [과제3 - MVC/MVVM/MVP 디자인 패턴에 대해 알아보고, 프로그래밍 설계에서 디자인 패턴이 왜 필요할까에 대해 토론하고, 주된 논의 내용과 결론을 요약해주세요.
+](https://www.notion.so/MVC-MVVM-MVP-3d45781b87634b7389d30570d3be0d85)
 
 # 중간 산출물
 - [DayOne 기능정리](https://github.com/boostcamp3-iOS/team-a2/wiki/DayOne-%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC) 
