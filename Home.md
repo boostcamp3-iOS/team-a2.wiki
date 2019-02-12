@@ -25,6 +25,7 @@ Welcome to the team-a2 wiki!
 ](https://www.notion.so/MVC-MVVM-MVP-3d45781b87634b7389d30570d3be0d85)
 ### 3주차
 - [3주차 - 월요일](https://github.com/boostcamp3-iOS/team-a2/wiki/3%EC%A3%BC%EC%B0%A8---%EC%9B%94%EC%9A%94%EC%9D%BC)
+- [나는 프로그래머인데 왜 H.I.G를 배울까? -hybree](https://github.com/boostcamp3-iOS/team-a2/wiki/hig)
 
 # 중간 산출물
 - [DayOne 기능정리](https://github.com/boostcamp3-iOS/team-a2/wiki/DayOne-%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC) 
