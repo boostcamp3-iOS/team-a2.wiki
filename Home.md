@@ -12,8 +12,10 @@ Welcome to the team-a2 wiki!
 
 [commit style guide](https://github.com/boostcamp3-iOS/team-a2/wiki/commit-style)
 # Tutoring Log
+### 1주차
 - [1주차 - 월요일](https://github.com/boostcamp3-iOS/team-a2/wiki/1%EC%A3%BC%EC%B0%A8-%EC%9B%94%EC%9A%94%EC%9D%BC)
 - [1주차 - 목요일](https://github.com/boostcamp3-iOS/team-a2/wiki/1%EC%A3%BC%EC%B0%A8-%EB%AA%A9%EC%9A%94%EC%9D%BC)
+### 2주차
 - [2주차 - 월요일](https://github.com/boostcamp3-iOS/team-a2/wiki/2주차---월요일)
 - [2주차 - 목요일](https://github.com/boostcamp3-iOS/team-a2/wiki/2주차-목요일)
 - [과제1 - 데이터 CRUD에 해당하는 HTTP 메서드를 연결지어보고 각 특징에 대해 면밀히 분석 후 모둠이 구상하는 서비스에서 어떤 API에 어떻게 적용되어야 하는지 논의해보기](https://www.notion.so/Assignment1-HTTP-API-512f5fef91cd4d999159125ca89aada1)
@@ -21,6 +23,8 @@ Welcome to the team-a2 wiki!
 ](https://github.com/boostcamp3-iOS/team-a2/wiki/Encoding)
 - [과제3 - MVC/MVVM/MVP 디자인 패턴에 대해 알아보고, 프로그래밍 설계에서 디자인 패턴이 왜 필요할까에 대해 토론하고, 주된 논의 내용과 결론을 요약해주세요.
 ](https://www.notion.so/MVC-MVVM-MVP-3d45781b87634b7389d30570d3be0d85)
+### 3주차
+- [3주차 - 월요일](https://github.com/boostcamp3-iOS/team-a2/wiki/3%EC%A3%BC%EC%B0%A8---%EC%9B%94%EC%9A%94%EC%9D%BC)
 
 # 중간 산출물
 - [DayOne 기능정리](https://github.com/boostcamp3-iOS/team-a2/wiki/DayOne-%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC) 
