@@ -1,5 +1,5 @@
 ## CocoaPods 에 3주차에 만들었던 Custom Button 을 업로드하기!
-간략하게 버튼에 들어갈 만한 속성을 주고 이를 
+[버튼 origin repo](https://github.com/caution-dev/TIL/tree/master/MyButton)
 ### 결과
 
 --------------------------------------------------------------------------------
