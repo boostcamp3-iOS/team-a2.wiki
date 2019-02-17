@@ -26,7 +26,8 @@ Welcome to the team-a2 wiki!
 - [나는 프로그래머인데 왜 H.I.G를 배울까? -hybree](https://github.com/boostcamp3-iOS/team-a2/wiki/hig)
 ### 3주차
 - [3주차 - 월요일](https://github.com/boostcamp3-iOS/team-a2/wiki/3%EC%A3%BC%EC%B0%A8---%EC%9B%94%EC%9A%94%EC%9D%BC)
-
+### 4주차
+- [과제 - CoCo](https://github.com/boostcamp3-iOS/team-a2/wiki/4%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8%EB%B3%84-%EA%B3%BC%EC%A0%9C---Coco)
 
 # 중간 산출물
 - [DayOne 기능정리](https://github.com/boostcamp3-iOS/team-a2/wiki/DayOne-%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC) 
