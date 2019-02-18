@@ -29,7 +29,7 @@ Welcome to the team-a2 wiki!
 - [3주차 - 월요일](https://github.com/boostcamp3-iOS/team-a2/wiki/3%EC%A3%BC%EC%B0%A8---%EC%9B%94%EC%9A%94%EC%9D%BC)
 ### 4주차
 - [과제 - CoCo](https://github.com/boostcamp3-iOS/team-a2/wiki/4%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8%EB%B3%84-%EA%B3%BC%EC%A0%9C---Coco)
-- [과제](https://github.com/boostcamp3-iOS/team-a2/wiki/스위프트에-옵셔널은-왜-존재할까%3F): 스위프트에 옵셔널은 왜 필요할까?
+- [과제 - 스위프트에 옵셔널은 왜 필요할까?](https://github.com/boostcamp3-iOS/team-a2/wiki/스위프트에-옵셔널은-왜-존재할까%3F)
 # 중간 산출물
 - [DayOne 기능정리](https://github.com/boostcamp3-iOS/team-a2/wiki/DayOne-%EA%B8%B0%EB%8A%A5%EC%A0%95%EB%A6%AC) 
 - [OneDay 기능명세](https://docs.google.com/spreadsheets/d/1ZsYx74p-QbSNbjjnoEGnU3S3vZ9cZ-T_bV6MNB_x7nY/edit#gid=1928828845) 
